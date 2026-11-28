@@ -196,7 +196,7 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
               <Plane className="w-10 h-10 text-slate-300 mx-auto" />
               <p className="font-medium">Your drone payload bay is empty.</p>
               <p className="text-[11px] text-slate-400">
-                Explore campus cafes and add your favorite dishes!
+                Explore campus cafes and add your favorite foods!
               </p>
             </div>
           ) : (
